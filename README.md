@@ -1,6 +1,6 @@
 # Control Avanzado: control de velocidad de un motor DC
 
-Proyecto en equipo de la asignatura Control Avanzado (Ingeniería Electrónica, Universidad del Quindío, 7.º semestre, 2025). Nota: 4,5 / 5,0.
+Proyecto en equipo de la asignatura Control Avanzado (Ingeniería Electrónica, Universidad del Quindío, 7.º semestre, 2025). 
 
 Controla la velocidad de un motor DC con una referencia de 1000 RPM, con dos estrategias: un PID discreto y un controlador difuso.
 
